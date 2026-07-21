@@ -1,0 +1,6 @@
+{
+  "name": "Jothy Coir",
+  "description": "Direct-from-source manufacturer of EC-controlled organic growing media, cocopeat blocks, and industrial coir fibre. Serving global horticulture since 2009.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
